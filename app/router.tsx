@@ -82,7 +82,7 @@ registerHomeComponents({
   'slider-products-with-header': SliderProductsWithHeader,
   'enhanced-square-banners': EnhancedSquareBanners,
   blog: Blog,
-  // The Oud theme's own block (twilight.json `home.oud-hero`).
+  // The Ambrosa theme's own block (twilight.json `home.oud-hero`).
   'oud-hero': OudHero,
 });
 

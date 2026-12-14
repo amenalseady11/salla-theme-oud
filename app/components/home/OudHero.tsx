@@ -4,7 +4,7 @@ import { getCdnImageSrcSet, getCdnImageUrl } from '@salla.sa/twilight-theme-engi
 import { blockLinkUrl } from '../../lib/blockLink';
 
 /**
- * Perfume showcase (واجهة العطور): the Oud theme's own home block, declared in
+ * Perfume showcase (واجهة العطور): the Ambrosa theme's own home block, declared in
  * twilight.json as `home.oud-hero` and registered in app/router.tsx.
  * Styling: app/styles/06-theme/_oud.scss.
  */

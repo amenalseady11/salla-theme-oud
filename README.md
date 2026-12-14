@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# عود | Oud
+# أمبروزا | Ambrosa
 
 ثيم فاخر داكن لمتاجر العطور والبخور على منصة سلة.
 
@@ -79,7 +79,7 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 ---
 
-# Oud (عود)
+# Ambrosa (أمبروزا)
 
 A dark, luxurious Salla theme for perfume, oud and bakhoor stores.
 
