@@ -1,0 +1,130 @@
+/*
+ * Oud (عود) — what this theme changes on top of Raed's styles.
+ * Imported last from app/styles/app.scss, so equal selectors here win.
+ * Colours come from the tokens in 01-settings/global.scss (they follow the
+ * merchant's colour scheme and dark mode); the store colour is `primary`.
+ */
+
+:root {
+  --theme-accent: #c9a45c;
+}
+
+/* The theme's button: home blocks of this theme use it for their call to action. */
+.theme-btn {
+  @apply inline-flex items-center justify-center gap-2 bg-primary px-7 py-3 text-sm font-bold text-primary-reverse transition-opacity hover:opacity-90;
+  border-radius: var(--s-radius);
+}
+
+/* Dark by default (twilight.json `dark_mode`): warm black and gold instead of Raed's neutral dark. */
+@mixin oud-dark-tokens {
+  --theme-page: 17 14 11;
+  --theme-surface: 27 22 17;
+  --theme-surface-alt: 35 29 23;
+  --theme-main: 242 233 218;
+  --theme-muted: 180 164 142;
+  --theme-line: 60 50 40;
+  --color-surface: rgb(var(--theme-surface));
+}
+
+html[data-color-scheme='dark'] {
+  @include oud-dark-tokens;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-color-scheme='system'] {
+    @include oud-dark-tokens;
+  }
+}
+
+/* Section titles: a thin gold rule under them. */
+.s-block__title h2 {
+  @apply text-2xl font-bold tracking-wide;
+}
+
+.s-block__title .right-side {
+  @apply relative pb-3;
+
+  &::after {
+    content: '';
+    @apply absolute bottom-0 h-px w-16;
+    inset-inline-start: 0;
+    background: var(--theme-accent);
+  }
+}
+
+/* Product cards: a hairline gold frame instead of a shadow. */
+.s-product-card-entry {
+  @apply border shadow-none;
+  border-color: rgb(var(--theme-line));
+  transition: border-color 0.3s;
+
+  &:hover {
+    border-color: var(--theme-accent);
+  }
+}
+
+.site-header__bar {
+  border-bottom: 1px solid rgb(var(--theme-line));
+}
+
+/* The showcase block (home.oud-hero). */
+.oud-hero {
+  @apply py-10 lg:py-16;
+  background:
+    radial-gradient(60% 80% at 85% 20%, rgb(201 164 92 / 0.14), transparent 70%),
+    rgb(var(--theme-surface-alt));
+}
+
+.oud-hero__inner {
+  @apply grid items-center gap-10 lg:grid-cols-2;
+}
+
+.oud-hero__eyebrow {
+  @apply mb-3 text-sm font-bold tracking-widest;
+  color: var(--theme-accent);
+}
+
+.oud-hero__title {
+  @apply mb-4 text-3xl font-bold leading-snug text-main lg:text-5xl;
+}
+
+.oud-hero__desc {
+  @apply mb-6 max-w-lg text-base leading-8 text-muted;
+}
+
+.oud-hero__notes {
+  @apply mb-8 grid max-w-lg grid-cols-3 border-y py-4 text-center;
+  border-color: rgb(var(--theme-line));
+
+  dt {
+    @apply mb-1 text-xs font-bold;
+    color: var(--theme-accent);
+  }
+
+  dd {
+    @apply text-sm text-main;
+  }
+}
+
+.oud-hero__note + .oud-hero__note {
+  border-inline-start: 1px solid rgb(var(--theme-line));
+}
+
+.oud-hero__actions {
+  @apply flex flex-wrap items-center gap-4;
+}
+
+.oud-hero__badge {
+  @apply text-sm text-muted;
+}
+
+.oud-hero__media {
+  @apply mx-auto w-full max-w-md overflow-hidden p-2;
+  border: 1px solid var(--theme-accent);
+  border-radius: 999px 999px var(--s-radius) var(--s-radius);
+
+  img {
+    @apply aspect-[4/5] h-full w-full object-cover;
+    border-radius: 999px 999px var(--s-radius) var(--s-radius);
+  }
+}

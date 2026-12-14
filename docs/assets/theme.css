@@ -1,0 +1,32 @@
+:root{--bg:#120f0c;--surface:#1b1611;--alt:#231d17;--text:#f2e9da;--muted:#b4a48e;--line:#3c3228;--primary:#c9a45c;--on-primary:#1b1408;--accent:#c9a45c;--product-bg:#221b14;--footer-bg:#0d0b08;--radius:6px;--radius-lg:10px;--font-head:'Amiri';--font-body:'Tajawal';color-scheme:dark}
+/* Oud: warm black and gold, arched frames, centred titles */
+.announce{background:#0d0b08;color:var(--accent);letter-spacing:.04em}
+.header{background:rgb(27 22 17 / .92);backdrop-filter:blur(8px)}
+.logo{color:var(--accent);font-size:28px}
+.section-head{flex-direction:column;align-items:center;text-align:center}
+.section-head h2::after{content:'';display:block;width:56px;height:1px;background:var(--accent);margin:12px auto 0}
+.card{border-color:var(--line)}
+.card:hover{border-color:var(--accent);box-shadow:none}
+.card__title{font-family:var(--font-head);font-size:18px}
+.price strong{color:var(--accent)}
+.btn{letter-spacing:.02em}
+.card__add{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.card__add:hover{background:var(--accent);color:var(--on-primary);opacity:1}
+.cat{background:transparent;font-family:var(--font-head);font-size:19px}
+.hero{padding:56px 0 72px;background:radial-gradient(60% 80% at 15% 20%,rgb(201 164 92 / .14),transparent 70%),var(--alt)}
+.hero__inner{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero__eyebrow{color:var(--accent);font-weight:700;letter-spacing:.18em;font-size:14px;margin-bottom:12px}
+.hero__title{font-size:clamp(34px,5vw,60px);margin-bottom:16px}
+.hero__desc{color:var(--muted);font-size:17px;max-width:520px;margin-bottom:24px}
+.hero__notes{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:14px 0;margin:0 0 28px;max-width:520px;text-align:center}
+.hero__notes div+div{border-inline-start:1px solid var(--line)}
+.hero__notes dt{color:var(--accent);font-size:12px;font-weight:700}
+.hero__notes dd{margin:0;font-size:14px}
+.hero__actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.hero__badge{color:var(--muted);font-size:14px}
+.hero__media{max-width:440px;margin-inline:auto;padding:8px;border:1px solid var(--accent);border-radius:999px 999px var(--radius) var(--radius);width:100%}
+.hero__media img{aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px var(--radius) var(--radius);width:100%}
+@media (max-width:860px){.hero__inner{grid-template-columns:1fr}.hero__media{max-width:320px;order:-1}}
+.stars{color:var(--accent)}
+.review{background:transparent;text-align:center}
+.footer{color:var(--muted)}
